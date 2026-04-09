@@ -1,0 +1,4 @@
+interface:
+  display_name: "Controlled AI Execution"
+  short_description: "Stage AI work with strict review gates."
+  default_prompt: "Use -ai-execution to run this task with one bounded scope, separate implementation and review agents, and verification before moving forward."
